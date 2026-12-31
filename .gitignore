@@ -1,0 +1,30 @@
+# Environment variables & secrets (NEVER commit)
+.env
+*.env
+!.env.example
+
+# Python / Virtual Environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Django local database, static builds, and user uploads
+db.sqlite3
+db.sqlite3-journal
+staticfiles/
+digital_records/media/
+
+# Local Vector Database (ChromaDB)
+chroma_db/
+digital_records/chroma_db/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
